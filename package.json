@@ -2,8 +2,9 @@
   "name": "usage-traffic-light-for-gemini",
   "displayName": "Usage Traffic Light for Gemini",
   "description": "Shows how much of your Gemini usage limits in Google Antigravity you have used, in the status bar.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "MevltK",
+  "license": "MIT",
   "icon": "images/icon.png",
   "galleryBanner": {
     "color": "#1A2B6B",
