@@ -1,0 +1,60 @@
+{
+  "name": "usage-traffic-light-for-gemini",
+  "displayName": "Usage Traffic Light for Gemini",
+  "description": "Shows how much of your Gemini usage limits in Google Antigravity you have used, in the status bar.",
+  "version": "0.1.0",
+  "publisher": "MevltK",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#1A2B6B",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mk4953/usage-traffic-light-for-gemini.git"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "gemini",
+    "antigravity",
+    "google",
+    "usage",
+    "limits",
+    "status bar"
+  ],
+  "extensionKind": [
+    "workspace"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "geminiUsageStatus.refresh",
+        "title": "Refresh Usage",
+        "category": "Gemini Usage"
+      }
+    ],
+    "configuration": {
+      "title": "Gemini Usage Status",
+      "properties": {
+        "geminiUsageStatus.agyPath": {
+          "type": "string",
+          "default": "",
+          "scope": "machine",
+          "description": "Full path to the Antigravity CLI (agy). Leave empty to find it automatically."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "test": "node --test test/usageParser.test.js"
+  }
+}
